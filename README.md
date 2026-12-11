@@ -55,9 +55,6 @@ flowchart LR
 ```
 rag-testing-framework/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/
 │   ├── pipeline/
 │   │   ├── __init__.py
@@ -163,12 +160,3 @@ tests/test_metrics.py::TestCitationValidation::test_valid_citation_passes    PAS
 Python 3.11 · pytest · dataclasses · math (stdlib) · re (stdlib) · GitHub Actions
 No paid API key required — uses deterministic hash-based embeddings for full offline testing.
 
----
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
